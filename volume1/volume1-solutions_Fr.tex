@@ -1,0 +1,483 @@
+\documentclass[a4paper,12pt]{extarticle}
+
+\usepackage[utf8]{inputenc}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{shapes.callouts,decorations.pathreplacing,calligraphy}
+\usepackage{pgffor}
+\usepackage{igo}
+\usepackage{soul}
+\usepackage{contour}
+\usepackage{url}
+\usepackage{hyperref}
+\usepackage{multicol}
+%\usepackage{svg}
+\setlength{\columnseprule}{1pt}
+\setlength{\columnsep}{1cm}
+\def\columnseprulecolor{\color{orange}}
+
+
+\setlength{\fboxrule}{2pt}
+%\newcommand{\rectangle}{\fboxsep5pt\fbox{\rule{0pt}{0pt}\rule{0pt}{10pt}}}
+\newcommand{\rectangle}{}
+\newcommand{\smallrectangle}{\fboxsep10pt\fbox{\rule{10pt}{0pt}\rule{0pt}{10pt}}\hspace{5pt}}
+
+\newcommand{\problem}[7]{
+  #1
+
+  \medskip
+  
+\cleargoban  
+\white{#2}
+\black{#3}
+\white[1]{#5}
+\black[1]{#6}
+\gobansize{9}
+\showgoban[a1,i9]\\
+#4 #7
+
+\bigskip
+}
+
+\begin{document}
+\begin{center}
+  {\Large
+  Mon Premier Manuel de Go\\
+  Feuille de solutions}\\
+  Leandro Soriano Marcolino
+\end{center}
+\begin{multicols}{3}
+% Simple atari exercises, capture
+\noindent  Page 3--4
+  
+\problem{A noir de jouer: capture!}{d4}{e4,c4,d5}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{ }{d3}{1}
+
+\problem{A blanc de jouer: capture!}{f2,g3,e3}{f3}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{f4}{ }{1}
+
+\problem{A noir de jouer: capture!}{c7}{c6,b7,c8}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{ }{d7}{1}
+
+\problem{A blanc de jouer: capture!}{h9,j8,h7}{h8}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{g8}{ }{1}
+
+\columnbreak
+% Atari in the borders, capture
+
+\noindent Page 5--6
+
+\problem{A noir de jouer: capture!}{e9}{d9,e8}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{ }{f9}{1}
+
+\problem{A blanc de jouer: capture!}{h2,j1}{h1}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{g1}{ }{1}
+
+\problem{A noir de jouer: capture!}{j5}{h5,j4}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{ }{j6}{1}
+
+\problem{A blanc de jouer: capture!}{b4,a5}{a4}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{a3}{ }{1}
+
+\columnbreak
+
+% Atari in the corners, capture
+
+\noindent Page 7--8
+
+\problem{A noir de jouer: capture!}{a1}{a2}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{ }{b1}{1}
+
+\problem{A blanc de jouer: capture!}{h9}{j9}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{j8}{ }{1}
+
+\problem{A noir de jouer: capture!}{a9}{b9}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{ }{a8}{1}
+
+\problem{A blanc de jouer: capture!}{j2}{j1}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{h1}{ }{1}
+
+\columnbreak
+
+% Simple atari, defend.
+
+\noindent Page 9--10
+
+\problem{A noir de jouer: d\'{e}fends!}{e4,e6,d5}{e5}{Combien de pierres as-tu sauv\'{e}e(s)? \rectangle}{ }{f5}{1}
+
+\problem{A blanc de jouer: d\'{e}fends!}{f3}{f2,f4,g3}{Combien de pierres as-tu sauv\'{e}e(s)? \rectangle}{e3}{ }{1}
+
+\problem{A noir de jouer: d\'{e}fends!}{a2,b1,c2}{b2}{Combien de pierres as-tu sauv\'{e}e(s)? \rectangle}{ }{b3}{1}
+
+\problem{A blanc de jouer: d\'{e}fends!}{h7}{h8,j7,g7}{Combien de pierres as-tu sauv\'{e}e(s)? \rectangle}{h6}{ }{1}
+
+\columnbreak
+
+% Atari in the border, defend.
+
+\noindent Page 11--12
+
+\problem{A noir de jouer: d\'{e}fends!}{c2,b1}{c1,d2}{Combien de pierres as-tu sauv\'{e}e(s)? \rectangle}{ }{d1}{1}
+
+
+\problem{A blanc de jouer: d\'{e}fends!}{g9,f8}{g8,h9}{Combien de pierres as-tu sauv\'{e}e(s)? \rectangle}{f9}{ }{1}
+
+\problem{A noir de jouer: d\'{e}fends!}{b5,a6}{a5,b4}{Combien de pierres as-tu sauv\'{e}e(s)? \rectangle}{ }{a4}{1}
+
+\problem{A blanc de jouer: d\'{e}fends!}{j5,h6}{h5,j4}{Combien de pierres as-tu sauv\'{e}e(s)? \rectangle}{j6}{ }{1}
+
+\columnbreak
+
+% Atari in the corner, defend.
+
+\noindent Page 13
+
+\problem{A noir de jouer: d\'{e}fends!}{b9}{a9,b8}{Combien de pierres as-tu sauv\'{e}e(s)? \rectangle}{ }{a8}{1}
+
+\ul{Ou}
+
+\bigskip
+
+\problem{A noir de jouer: d\'{e}fends!}{b9}{a9,b8}{Combien de pierres as-tu sauv\'{e}e(s)? \rectangle}{ }{c9}{1}
+
+\problem{A blanc de jouer: d\'{e}fends!}{j1,h2}{h1}{Combien de pierres as-tu sauv\'{e}e(s)? \rectangle}{j2}{ }{1}
+
+\ul{Ou}
+
+\bigskip
+
+\problem{A blanc de jouer: d\'{e}fends!}{j1,h2}{h1}{Combien de pierres as-tu sauv\'{e}e(s)? \rectangle}{g1}{ }{1}
+
+\columnbreak
+
+\noindent Page 14
+
+\problem{A noir de jouer: d\'{e}fends!}{a2}{a1,b2}{Combien de pierres as-tu sauv\'{e}e(s)? \rectangle}{ }{b1}{1}
+
+\bigskip
+
+\ul{Ou}
+
+\bigskip
+
+\problem{A noir de jouer: d\'{e}fends!}{a2}{a1,b2}{Combien de pierres as-tu sauv\'{e}e(s)? \rectangle}{ }{a3}{1}
+
+\problem{A blanc de jouer: d\'{e}fends!}{j9,h8}{j8}{Combien de pierres as-tu sauv\'{e}e(s)? \rectangle}{h9}{ }{1}
+
+\bigskip
+
+\ul{Ou}
+
+\bigskip
+
+\problem{A blanc de jouer: d\'{e}fends!}{j9,h8}{j8}{Combien de pierres as-tu sauv\'{e}e(s)? \rectangle}{j7}{ }{1}
+
+\columnbreak
+
+% Atari, capture multiple stones.
+
+\noindent Page 15--16
+
+\problem{A noir de jouer: capture!}{d4,d5,d6}{d3,c4,c5,c6,e4,e5,e6}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{ }{d7}{3}
+
+\problem{A blanc de jouer: capture!}{e2,d3,d4,d5,e6,f6,f3,f4}{e3,e4,e5,f5}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{g5}{ }{4}
+
+% Atari, multiple stones, border.
+
+\problem{A noir de jouer: capture!}{e1,e2,e3,e4}{d1,d2,d3,d4,f1,f2,f3,f4}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{ }{e5}{4}
+
+\problem{A blanc de jouer: capture!}{a2,b3,b4,b5,b6,b7,b8}{a3,a4,a5,a6,a7,a8,a9}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{b9}{ }{7}
+
+\columnbreak
+
+% Atari, multiple stones, first introduction to net tesuji.
+
+\noindent Page 17--18
+
+\problem{A noir de jouer: capture!}{e5,e6}{d5,d6,e4,f4,f6,e7}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{ }{f5}{2}
+
+\problem{A blanc de jouer: capture!}{d5,d6,e4,f4,f6,e7}{e5,e6,f5}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{g5}{ }{3}
+
+% Atari towards the border, first introduction to ladders.
+
+\problem{A noir de jouer: capture!}{f3,f4,g4,g5,h5,h6,j6}{e3,e4,f2,g3,f5,h4,g6,j5,h7}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{ }{j7}{7}
+
+\problem{A blanc de jouer: capture!}{a7,a8,b9,c8,b6,d7,c5,e6,d4,f5,e3,g4,f2,h3,g1,j2}{b8,b7,c7,c6,d6,d5,e5,e4,f4,f3,g3,g2,h2,h1}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{j1}{ }{14}
+
+\columnbreak
+
+% Capture, last liberty inside group.
+
+\noindent Page 19--20
+
+\problem{A noir de jouer: capture!}{d3,d4,d5,c3,c5,b3,b4,b5}{a3,a4,a5,e3,e4,e5,b6,c6,d6,b2,c2,d2}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{ }{c4}{8}
+
+\problem{A blanc de jouer: capture!}{b2,a3,b4,c1,c5,d2,d4,e3}{b3,c4,d3,c2}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{c3}{ }{4}
+
+% Capture, last liberty inside group, border and corner.
+
+\problem{A noir de jouer: capture!}{a2,b2,b1}{a3,b3,c2,c1}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{ }{a1}{3}
+
+\problem{A blanc de jouer: capture!}{b9,b8,c7,d7,e7,f8,f9}{c9,c8,d8,e8,e9}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{d9}{ }{5}
+
+\columnbreak
+
+% Capture atari, first introduction to Ko.
+
+\noindent Page 21--22
+
+\problem{A noir de jouer: capture!}{c4,b3,c2,d3}{d4,e3,d2}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{ }{c3}{1}
+
+\problem{A blanc de jouer: capture!}{c4,b3,c2}{d4,e3,d2,c3}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{d3}{ }{1}
+
+\problem{A blanc de jouer: capture!}{f6,g7,g5}{h7,j6,h5,g6}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{h6}{ }{1}
+
+\problem{A noir de jouer: capture!}{f6,g7,g5,h6}{h7,j6,h5}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{ }{g6}{1}
+
+\columnbreak
+
+\noindent Page 23--24
+
+\problem{A noir de jouer: capture!}{d9,c8,b9}{e9,d8}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{ }{c9}{1}
+
+\problem{A blanc de jouer: capture!}{c8,b9}{e9,d8,c9}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{d9}{ }{1}
+
+\problem{A blanc de jouer: capture!}{j5,h4}{j4,h3,j2}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{j3}{ }{1}
+
+\problem{A noir de jouer: capture!}{j5,h4,j3}{h3,j2}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{ }{j4}{1}
+
+\columnbreak
+
+\noindent Page 25--26
+
+\problem{A noir de jouer: capture!}{j1,h2,j3}{h1}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{ }{j2}{1}
+
+\problem{A blanc de jouer: capture!}{h2,j3}{h1,j2}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{j1}{ }{1}
+
+\problem{A blanc de jouer: capture!}{b9}{a9,b8,a7}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{a8}{ }{1}
+
+\problem{A noir de jouer: capture!}{b9,a8}{b8,a7}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{ }{a9}{1}
+
+\columnbreak
+
+\noindent Page 27--28
+
+% Big group of stones, diagonal not needed.
+
+\problem{A noir de jouer: capture!}{c1,d1,e1,f1,g1,d2,e2,f2,e3}{b1,c2,d3,f3,g2,h1}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{ }{e4}{9}
+
+% Playing in the inside liberty.
+
+\problem{A blanc de jouer: capture!}{b1,c2,d3,f3,g2,h1,e4}{c1,d1,e1,f1,g1,d2,f2,e3}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{e2}{ }{8}
+
+% Connecting to the outside.
+
+\problem{A noir de jouer: d\'{e}fends!}{b1,c2,d3,f3,g2,h1}{c1,d1,e1,f1,g1,d2,e2,f2,e3,e5}{Combien de pierres as-tu sauv\'{e}e(s)? \rectangle}{ }{e4}{9}
+
+% Defending by capturing a stone, cannot simply extend from the atari.
+
+\problem{A blanc de jouer: d\'{e}fends!}{c1,d1,e1,f1,g1,d2,f2,e3,c3}{b1,c2,d3,f3,g2,h1,e4,d4}{Combien de pierres as-tu sauv\'{e}e(s)? \rectangle}{b2}{ }{Les réponses 7, 8 ou 9 sont possibles, selon le point de vue.}
+
+\columnbreak
+
+\noindent Page 29--30
+
+% Find an atari when there are several stones in the board.
+
+\problem{A noir de jouer: capture!}{c3,c7,e5,c5,d4,b6,b7}{g6,g3,e7,d6,d5,c6,b5}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{ }{c4}{1}
+
+\problem{A blanc de jouer: capture!}{c7,c3,g5,f4,e4,f3,e2}{e5,g3,g7,f6,e3,d4,f2,g2}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{d3}{ }{1}
+
+% Introduction to 2 eyes. One group can be captured, but the other one cannot.
+
+\problem{A noir de jouer: capture!}{a2,b2,c2,d2,d1,b1,f8,g8,h8,j8,f9,g9,h9}{a3,b3,c3,d3,e2,e1,e8,e9,f7,g7,h7,j7}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{ }{j9}{7}
+
+\problem{A blanc de jouer: capture!}{a4,b4,c4,d3,d2,d1,f9,f8,f7,g6,h6,j6}{a2,b1,b3,c2,a3,c3,c1,g9,h9,j9,g8,j8,g7,h7,j7}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{h8}{ }{8}
+
+\columnbreak
+
+\noindent Page 31--32
+
+% A gentle introduction to counting. Although here we are not considering territory, but just which group has more stones to be captured.
+
+\problem{Noir capture le plus grand groupe.}{c3,c4,c5,g1,g2,g3,g4}{b3,b4,b5,c2,c6,d3,d4,f1,f2,f3,f4,h1,h2,h3,h4}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{ }{g5}{4}
+
+
+\problem{Blanc capture le plus grand groupe.}{b1,a2,a3,a4,b5,c5,c1,e2,e3,e4,d1,d5,j1,h2,h3,h4,h5,h6,h7,h8}{b2,b3,b4,c4,c2,d2,d3,d4,j2,j3,j4,j5,j6,j7,j8}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{c3}{ }{8}
+
+% Also counting, but find the best group to defend. These also practice the notion of having two eyes.
+
+\problem{Noir défend le plus grand groupe.}{a3,a4,a5,b6,c6,d6,e6,f4,f3,b2,c2,d2,e2,c4,h1,h2,h3,h4,h6,h7,h8,h9,g8,f8,e8,d8,d9,f9,a6}{b3,b4,b5,c3,c5,d3,d5,e3,e4,e5,g5,j1,j2,j3,j4,j5,j6,j7,j8,j9,g6,f7,e7,d7,c7,b7,a7,b9,a8,c8}{Combien de pierres as-tu sauv\'{e}e(s)? \rectangle}{ }{f5}{10}
+
+
+\problem{Blanc défend le plus grand groupe.}{a8,b8,c8,d8,d9,b9,f8,a2,b2,b1,d2,f5,f6}{a7,b7,c7,d7,e9,a3,b3,c1,e5,e6,f4,g5,g6}{Combien de pierres as-tu sauv\'{e}e(s)? \rectangle}{c2}{ }{4}
+
+\columnbreak
+
+\noindent Page 33--34
+
+% Counting again, in the attack point of view. However, some groups have two eyes and cannot be captured.
+
+% In a real game some groups are already dead and do not need to be explicitly captured. The point for now is to practice the notion that these groups can be removed, and to count.
+
+\problem{Noir capture le plus grand groupe.}{a3,b3,b4,b5,b6,b7,a7,a5,h9,h8,h7,j7,a1,b1,h1,h2,h3,j1,j3}{c2,a2,b2,c3,c4,c5,c6,c7,b8,a8,g9,g8,g7,h6,j6,j8,g1,g2,g3,g4,h4,j4}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{ }{j2}{5}
+
+\problem{Blanc capture le plus grand groupe.}{a4,b4,c4,d3,d2,d1,d4,f1,f2,f3,f4,a8,b8,c8,h7,d6}{a2,b1,b3,c2,a3,c3,c1,e1,e2,e3,e4,g1,g2,g3,g4,a9,b9,c9,e9,g7,h6,h8}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{e5}{ }{4}
+
+\problem{A noir de jouer: capture!}{b1,b2,b3,a3,h9,h8,h7,h6,j6,j8,h1,j2,h3,g2,g1,g3,j3,a8,b8,c8,d8,e8,e9,c9}{a1,a4,b4,c1,c2,c3,g9,g8,g7,g6,h5,j5,f1,f2,f3,g4,h4,j4,f4,a7,b7,c7,d7,e7,f8,f9,b9}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{ }{a2}{4}
+
+\problem{A noir de jouer: capture!}{b1,b2,b3,a3,h9,h8,h7,h6,j6,j8,h1,j2,h3,g2,g1,g3,j3,a8,b8,c8,d8,e8,e9,c9,a2}{a4,b4,c1,c2,c3,g9,g8,g7,g6,h5,j5,f1,f2,f3,g4,h4,j4,f4,a7,b7,c7,d7,e7,f8,f9,b9}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{ }{a1}{5}
+
+\columnbreak
+
+\noindent Page 35--36
+
+\problem{A blanc de jouer: capture!}{b3,b4,b5,c6,d6,e6,f6,g6,h5,h4,h4,c2,d2,e2,f2,g2,h3,a7,b7,c7,d8,d9,b9,g9,d7,e7,f7,g7,h7,j7}{c3,c4,c5,d3,e3,f3,d5,e5,f5,g5,g4,g3,e4,a8,b8,c8,c9,e9,e8,f8,g8,h8,j8,h9}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{a9}{ }{4}
+
+\problem{Blanc capture.}{b3,b4,b5,c6,d6,e6,f6,g6,h5,h4,h4,c2,d2,e2,f2,g2,h3,a7,b7,c7,d8,d9,g9,d7,e7,f7,g7,h7,j7}{c3,c4,c5,d3,e3,f3,d5,e5,f5,g5,g4,g3,e4,a8,b8,c8,c9,e9,e8,f8,g8,h8,j8,h9,a9}{Combien de pierres as-tu captur\'{e}e(s)? \rectangle}{b9}{ }{5}
+
+\problem{Noir défends son groupe.}{g9,g8,g7,g6,g5,h5,j5,a7,b7,c8,c9,a3,b3,c3,d3,d2,d1,e3,f3,g3,h3,j3}{h9,h8,h7,h6,j6,a8,b8,b9,a2,b2,c2,c1,e1,e2,f2,g2,h2,j2}{Combien de pierres as-tu défendues? \rectangle}{ }{j8}{5}
+
+\problem{Blanc tue trois groupes.}{g9,g8,g7,g6,g5,h5,j5,a7,b7,c8,c9,a3,b3,c3,d3,d2,d1,e3,f3,g3,h3,j3}{h9,h8,h7,h6,j6,a8,b8,b9,a2,b2,c2,c1,e1,e2,f2,g2,h2,j2}{Combien de pierres seront capturées? \rectangle}{j8}{ }{12}
+
+\columnbreak
+
+%% Two new problems added
+
+\noindent Page 39--40
+
+\problem{Noir tue un groupe.}{h9,j8,g8,h7,g9,g7,j7,e1,e2,f2,g2,h2,j2,a5,b5,b6,b7,b8,a9,b9}{a4,b4,c4,d1,d2,d3,f9,f8,f7,g6,h6,j6,e3,f3,g3,h3,j3,c5,c6,c7,c8,c9}{Combien de pierres as-tu capturées? \rectangle}{ }{a7}{7}
+
+\problem{A blanc de jouer. Defends ton groupe.}{a2,b1,a3,b3,c2,c3,c1,h9,j8,g8,h7,g9,g7,j7,e1,e2,f2,g2,h2,j2,a5,b5,b6,b7,b8,a9,b9}{a4,b4,c4,d1,d2,d3,f9,f8,f7,g6,h6,j6,e3,f3,g3,h3,j3,c5,c6,c7,c8,c9}{Combien de pierres as-tu sauv\'{e}e(s)? \rectangle}{a7}{ }{7}
+
+%\noindent Page 40--41
+
+\problem{Noir tue un groupe.}{a2,a3,b3,c2,c3,c1,h9,j8,g8,h7,g9,g7,j7,e1,e2,f2,g2,h2,j2,a5,b5,b6,b7,b8,b9}{a4,b4,c4,d1,d2,d3,f9,f8,f7,g6,h6,j6,e3,f3,g3,h3,j3,c5,c6,c7,c8,c9}{Combien de pierres seront capturées? \rectangle}{ }{b1}{6}
+
+\problem{A blanc de jouer. Defends ton groupe.}{a2,a3,b3,c2,c3,c1,h9,j8,g8,h7,g9,g7,j7,e1,e2,f2,g2,h2,j2,a5,b5,b6,b7,b8,b9}{a4,b4,c4,d1,d2,d3,f9,f8,f7,g6,h6,j6,e3,f3,g3,h3,j3,c5,c6,c7,c8,c9}{Combien de pierres as-tu sauv\'{e}e(s)? \rectangle}{b1}{ }{6}
+
+\columnbreak
+
+\noindent Page 41
+
+\problem{Blanc tue deux groupes.}{c1,c2,c3,d3,e3,f4,g3,h3,j1,j2,j3,g4,f5,f6,f7,g8,h9,j9,g7,g9,f8,a5,b5,c5,d6,d7,d8,d9,c4}{d1,d2,e2,f2,f3,g2,h2,h1,g5,h5,h4,j4,g6,g7,h7,h8,j8,j6,b9,c9,c8,c7,a6,b6,c6,a8,a4,b4,b3,b2,b1,a1}{Combien de pierres seront capturées? \rectangle}{f1}{ }{14}
+
+\problem{Noir défend un groupe.}{c1,c2,c3,d3,e3,f4,g3,h3,j1,j2,j3,g4,f5,f6,f7,g8,h9,j9,g7,g9,f8,a5,b5,c5,d6,d7,d8,d9,c4}{d1,d2,e2,f2,f3,g2,h2,h1,g5,h5,h4,j4,g6,g7,h7,h8,j8,b9,c9,c8,c7,a6,b6,c6,a8,a4,b4,b3,b2,b1,a1,f1}{Combien de pierres as-tu sauv\'{e}e(s)? \rectangle}{ }{j6}{9}
+
+%\vfill\null\columnbreak
+
+\noindent Page 44
+
+\medskip
+
+Dans les exercices suivants, il existe plusieurs façons différentes d'organiser le calcul, qui aboutissent toutes au même résultat final. Nous ne présentons que quelques exemples.
+
+\medskip
+
+Compter les territoires
+
+\medskip
+
+  \cleargoban
+%  \largegoban
+  \gobansize{9}
+  \black{e5,e3,e7,c5,b5,e2,g5,e8,h5,j5,f5,e1,e4,f9,e9,j6,g6,g4,a4,a5,c4,d3,f3,e6}
+  \white{g3,g7,c3,b4,d2,b2,f8,h6,h8,h4,j3,f2,h2,f1,g9,f7,j7,h7,j4,a3,d1,b3,c1,f6,g1}
+  \showgoban[a1,i9]
+
+  Blanc a \ul{$4$} $+$ \ul{$4$} $+$ \ul{$5$} $=$ \ul{$13$} points.
+  
+  Noir a \ul{$4$} $\times$ \ul{$4$} $+$ \ul{$3$} $=$ \ul{$19$} points.
+
+  \medskip
+  
+    \ul{Noir} gagne.
+
+\vfill\null\columnbreak
+    
+  Compter les territoires
+
+\bigskip
+  
+  %\bigskip
+
+  \cleargoban
+
+  \gobansize{9}
+
+  \black{e5,f7,f3,d2,g6,f6,h5,e8,e9,j6,j7,j5,d3,e4,e7,d9,c1,d1,d4,d6,d5}
+  \white{c3,c7,c5,g7,f8,h6,h8,g9,f9,h7,j8,c2,d4,d7,d8,c9,b1,b2,c4,c6}
+  \showgoban[a1,i9]
+
+  Blanc a \ul{$7$} $\times$ \ul{$2$} $+$ \ul{$3$} $+$  \ul{$3$} $=$  \ul{$20$} points.
+
+  Noir a \ul{$4$} $\times$ \ul{$3$} $+$ \ul{$9$} $=$ \ul{$21$} points.
+
+  \ul{Ou}
+
+  Noir a \ul{$5$} $\times$ \ul{$2$} $+$ \ul{$11$} $=$ \ul{$21$} points.
+
+  \medskip
+  
+     \ul{Noir} gagne.
+
+%\vfill\null\columnbreak
+\bigskip   
+     
+\noindent Page 46
+
+\medskip
+
+     Qui a gagné?
+
+     \bigskip
+     
+\cleargoban
+\gobansize{9}
+\black{e5,f3,c7,d7,e8,e6,b6,c8,c5,d2,b4,a3,a4,g5,h4,e3,d5,h3,j2,h2,f6,b9,b8,f4,e1,d3}
+\white{d6,g7,c6,e7,f8,f7,d8,e9,c3,c2,b3,a2,b1,h5,h6,d4,j4,j3,j5,g6,c9,d9,e4,d1,c1,c4}
+\clear{e8} % black
+\clear{c6,d6} % white
+\showgoban[a1,i9]
+
+ \begin{tikzpicture}[remember picture, overlay]
+    \draw (5.0,1) node[font=\tiny] {Prisonniers de Noir: \whitestone \whitestone};
+    \draw (5.0,3.3) node[font=\tiny] {Prisonniers de Blanc: \blackstone};
+ \end{tikzpicture}
+
+ Blanc a \ul{$13$} $-$ \ul{$2$} $+$ \ul{$6.5$} $=$ \ul{$17.5$} points.
+
+ Noir a \ul{$19$} $-$ \ul{$1$} $=$ \ul{$18$} points.
+
+ \medskip
+ 
+ \ul{Noir} gagne.
+
+ \bigskip
+ 
+Si vous considérez le komi comme étant de $7.5$, alors Blanc obtient $18.5$ points. Fait intéressant, avec cette règle, c'est Blanc qui gagne au lieu de Noir!
+ 
+% \bigskip
+
+\end{multicols}
+
+%\vfill\null\columnbreak
+\newpage
+
+Qui a gagné?
+
+\bigskip
+ 
+\cleargoban
+\gobansize{9}
+\black{f6,c7,c3,c4,d5,e6,f2,e3,d2,c2,f7,e8,d9,d8,c1,d6}
+\white{d4,g3,g7,g6,f5,e4,e2,d3,f3,e1,f8,g8,e9,f9,d1,e5}
+\clear{e3} %black
+\showgoban[a1,i9]
+
+ \begin{tikzpicture}[remember picture, overlay]
+    \draw (4.8,1) node[font=\tiny] {Prisonnier de Noir:};
+    \draw (5.0,3.33) node[font=\tiny] {Prisonniers de Blanc: \blackstone};
+ \end{tikzpicture}
+
+Blanc a \ul{$27$} $-$ \ul{$0$} $+$ \ul{$6.5$} $=$ \ul{$33.5$} points.
+
+Noir a \ul{$24$} $-$ \ul{$2$} $=$ \ul{$22$} points.
+
+\medskip
+
+\ul{Blanc} gagne.
+
+\medskip
+
+Si vous considérez le komi comme étant de $7.5$, Blanc obtient $34.5$ points.
+\end{document}
