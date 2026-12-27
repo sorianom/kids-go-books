@@ -10,6 +10,12 @@ It is possible to find basic Go problems on-line. However, usually many parents 
 
 You will find in the middle of the book a ``Capture Go'' board. Capture Go is a great introduction to Go, and it can be entirely played by drawing stones. I would recommend printing and laminating a $9 \times 9$ Go Board with white background, and playing Capture Go by drawing stones over it using white board markers. The stones can be erased afterwards with a wipe, allowing many games to be played by drawing. In that way kids can draw funny faces in the stones, balloons with dialogues, etc, allowing them to play Go and express their creativity and imagination at the same time. After the game is over, most often the board also evolves into a full drawing. That will make it really fun for them! You can find a plain $9 \times 9$ Go board to be printed at [http://micans.org/goboards/.](http://micans.org/goboards/)
 
+## Translations
+French version:
+- [Download Book](https://github.com/sorianom/kids-go-books/releases/download/v1.0-fr/volume1_Fr.pdf)
+- [Download Solutions Sheet](https://github.com/sorianom/kids-go-books/releases/download/v1.0-fr/volume1-solutions_Fr.pdf)
+- Printed Version on Amazon: [UK](https://www.amazon.co.uk/dp/B0GQXKLWRV), [US](https://www.amazon.com/dp/B0GQXKLWRV), [DE](https://www.amazon.de/dp/B0GQXKLWRV), [FR](https://www.amazon.fr/dp/B0GQXKLWRV), [ES](https://www.amazon.es/dp/B0GQXKLWRV), [IT](https://www.amazon.it/dp/B0GQXKLWRV), [NL](https://www.amazon.nl/dp/B0GQXKLWRV), [PL](https://www.amazon.pl/dp/B0GQXKLWRV), [SE](https://www.amazon.se/dp/B0GQXKLWRV), [JP](https://www.amazon.co.jp/dp/B0GQXKLWRV), [CA](https://www.amazon.ca/dp/B0GQXKLWRV), [AU](https://www.amazon.com.au/dp/B0GQXKLWRV)
+
 ## Credits
 Most images come from [Open Clipart](https://openclipart.org), and are Public Domain:
 
